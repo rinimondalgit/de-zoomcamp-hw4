@@ -1,0 +1,16 @@
+name: 'zoomcamp_taxi'
+version: '1.0'
+config-version: 2
+
+profile: 'default'
+
+model-paths: ["models"]
+
+models:
+  zoomcamp_taxi:
+    staging:
+      materialized: view
+    intermediate:
+      materialized: view
+    marts:
+      materialized: table
